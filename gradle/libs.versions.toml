@@ -11,7 +11,7 @@ bcv = "0.18.2"
 korro = "0.2.2"
 
 ktor = "3.4.2"
-kotlinx-datetime = "0.7.1"
+kotlinx-datetime = "0.9.0-0.6.x-compat"
 
 [libraries]
 # build plugins
